@@ -1,0 +1,8 @@
+<link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+{% extends "base.html" %}
+{% block title %}Home — Millie{% endblock %}
+{% block content %}
+<p> {{ factOne }}</p>
+<p> {{ factTwo}}</p>
+<p> {{ factThree }}</p>
+{% endblock %}

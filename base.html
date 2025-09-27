@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% block title %}All about Millie{% endblock %}</title>
+
+<link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+{% block extra_head %}{% endblock %}
+</head>
+
+<body>
+<header>
+<h1>Fun facts about my dog Millie</h1>
+</header>
+<!-- Page-specific content will go here -->
+<main>
+{% block content %}{% endblock %}
+</main>
+<!-- Shared footer -->
+<footer>
+<p>To adopt a dog like Millie check out this link! </p>
+</footer>
+</body>
